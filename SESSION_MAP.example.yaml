@@ -1,0 +1,27 @@
+# SESSION_MAP (demo, fake data)
+# Sample lane registry. status = active | parked | waiting-for-review | blocked | done.
+# Only "active" lanes start without an override.
+
+version: 1
+
+lanes:
+  - id: "1"
+    name: "demo-web-app"
+    repo: "demo-web-app"
+    status: active
+    owner: "demo-session-1"
+    notes: "Sample app lane."
+
+  - id: "2"
+    name: "demo-data-pipeline"
+    repo: "demo-data-pipeline"
+    status: active
+    owner: "demo-session-2"
+    notes: "Sample pipeline lane."
+
+  - id: "3"
+    name: "demo-cli-tool"
+    repo: "demo-cli-tool"
+    status: parked
+    owner: ""
+    notes: "Parked sample lane (will not start without an override)."
