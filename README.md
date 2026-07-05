@@ -1,6 +1,6 @@
-# Lanes - public demo (fake data only)
+# Star Command - public demo (fake data only)
 
-This is a **safe, public demo** of "Lanes," a local-first, human-in-the-loop command center for
+This is a **safe, public demo** of "Star Command," a local-first, human-in-the-loop command center for
 running several AI coding agents at once without them stepping on each other. Everything here is
 **fictional sample data** - no real projects, clients, or secrets. It exists to show how the system
 is organized, not to expose any real work.
